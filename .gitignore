@@ -1,0 +1,29 @@
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Heavy media — keep in Drive / CC / B2
+*.mov
+*.mp4
+*.mxf
+*.braw
+*.r3d
+*.psd
+*.psb
+*.ai
+*.aep
+*.prproj
+*.zip
+
+# Build output
+node_modules/
+dist/
+.next/
